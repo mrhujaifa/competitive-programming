@@ -1,0 +1,1 @@
+maxStudent == nullptr ||
